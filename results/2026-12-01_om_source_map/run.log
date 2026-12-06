@@ -1,0 +1,122 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796134808.475228      61 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[    11s | peak RSS  2.7 GB] {
+ "alpaca": {
+  "rows": 51280,
+  "unique": 51280,
+  "duplicate_rate": 0.0,
+  "words_median": 11.0,
+  "words_p90": 22.0
+ },
+ "arxiv_math": {
+  "rows": 50488,
+  "unique": 49965,
+  "duplicate_rate": 0.0104,
+  "words_median": 7.0,
+  "words_p90": 11.0
+ },
+ "dolly": {
+  "rows": 10684,
+  "unique": 10515,
+  "duplicate_rate": 0.0158,
+  "words_median": 9.0,
+  "words_p90": 22.0
+ },
+ "evol": {
+  "rows": 26530,
+  "unique": 26467,
+  "duplicate_rate": 0.0024,
+  "words_median": 22.0,
+  "words_p90": 44.0
+ },
+ "evol_code": {
+  "rows": 41090,
+  "unique": 41067,
+  "duplicate_rate": 0.0006,
+  "words_median": 23.0,
+  "words_p90": 43.0
+ },
+ "gpt4_teacher": {
+  "rows": 88933,
+  "unique": 17083,
+  "duplicate_rate": 0.8079,
+  "words_median": 14.0,
+  "words_p90": 25.0
+ },
+ "lamini": {
+  "rows": 1826798,
+  "unique": 1655343,
+  "duplicate_rate": 0.0939,
+  "words_median": 18.0,
+  "words_p90": 41.0
+ },
+ "self_instruct = super_nat_instr": {
+  "rows": 77840,
+  "unique": 76625,
+  "duplicate_rate": 0.0156,
+  "words_median": 19.0,
+  "words_p90": 35.0
+ },
+ "t0": {
+  "rows": 80427,
+  "unique": 79046,
+  "duplicate_rate": 0.0172,
+  "words_median": 33.0,
+  "words_p90": 46.0
+ }
+}
+[    12s | peak RSS  2.7 GB] balanced sample: {'alpaca': 10000, 'arxiv_math': 10000, 'dolly': 10000, 'evol': 10000, 'evol_code': 10000, 'gpt4_teacher': 10000, 'lamini': 10000, 'self_instruct = super_nat_instr': 10000, 't0': 10000}
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2394.73it/s]
+[    40s | peak RSS  3.3 GB] embedded balanced sample (90000, 384)
+[    50s | peak RSS  3.5 GB] embedded all 51,280 unique prompts of alpaca
+[    57s | peak RSS  3.5 GB] embedded all 49,965 unique prompts of arxiv_math
+[    59s | peak RSS  3.5 GB] embedded all 10,515 unique prompts of dolly
+[    67s | peak RSS  3.5 GB] embedded all 26,467 unique prompts of evol
+[    80s | peak RSS  3.5 GB] embedded all 41,067 unique prompts of evol_code
+[    83s | peak RSS  3.5 GB] embedded all 17,083 unique prompts of gpt4_teacher
+[   496s | peak RSS  4.3 GB] embedded all 1,655,343 unique prompts of lamini
+[   518s | peak RSS  4.3 GB] embedded all 76,625 unique prompts of self_instruct = super_nat_instr
+[   542s | peak RSS  4.3 GB] embedded all 79,046 unique prompts of t0
+[   542s | peak RSS  4.3 GB] cosine matrix done; dataset-wide mean pairwise cosine 0.06088996257510005
+[   542s | peak RSS  4.3 GB] intermediate files saved
+[   543s | peak RSS  4.3 GB] 15-NN 0/90,000
+[   563s | peak RSS  4.3 GB] 15-NN 20,480/90,000
+[   582s | peak RSS  4.3 GB] 15-NN 40,960/90,000
+[   601s | peak RSS  4.3 GB] 15-NN 61,440/90,000
+[   621s | peak RSS  4.3 GB] 15-NN 81,920/90,000
+[   628s | peak RSS  4.3 GB] 15-NN done
+[   631s | peak RSS  4.4 GB] silhouette done
+[   646s | peak RSS  4.4 GB] linear probe accuracy 0.7110222222222222
+                         source    rows  unique  duplicate_rate  words_median  embedded_for_cosine  intra_cos  mean_inter_cos            closest_other_source  knn15_same_source  silhouette  probe_recall
+                   gpt4_teacher   88933   17083           0.808          14.0                17083      0.157           0.074                          alpaca              0.699       0.050         0.776
+                             t0   80427   79046           0.017          33.0                79046      0.150           0.056                    gpt4_teacher              0.813       0.059         0.927
+self_instruct = super_nat_instr   77840   76625           0.016          19.0                76625      0.118           0.068                    gpt4_teacher              0.539      -0.010         0.733
+                      evol_code   41090   41067           0.001          23.0                41067      0.116           0.036 self_instruct = super_nat_instr              0.748       0.040         0.880
+                     arxiv_math   50488   49965           0.010           7.0                49965      0.114           0.027                           dolly              0.837       0.067         0.938
+                         alpaca   51280   51280           0.000          11.0                51280      0.094           0.067                    gpt4_teacher              0.294      -0.029         0.437
+                           evol   26530   26467           0.002          22.0                26467      0.075           0.060                    gpt4_teacher              0.220      -0.037         0.429
+                         lamini 1826798 1655343           0.094          18.0              1655343      0.062           0.055                    gpt4_teacher              0.399      -0.044         0.513
+                          dolly   10684   10515           0.016           9.0                10515      0.061           0.040                          alpaca              0.525      -0.005         0.766
+{
+ "rows_total": 2254070,
+ "unique_embedded_for_cosine": 2007391,
+ "embed_all": true,
+ "n_per_source_sample": 10000,
+ "n_sample": 90000,
+ "n_sources": 9,
+ "encoder": "sentence-transformers/all-MiniLM-L6-v2 (max 128 tokens)",
+ "dataset_mean_pairwise_cos": 0.06088996257510005,
+ "knn_k": 15,
+ "knn_chance": 0.1111111111111111,
+ "knn15_same_source_overall": 0.5639451851851852,
+ "silhouette_overall": 0.010171625763177872,
+ "probe_accuracy": 0.7110222222222222,
+ "probe_chance": 0.1111111111111111
+}
+/usr/local/lib/python3.13/dist-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[   800s | peak RSS  4.4 GB] umap done
+[   802s | peak RSS  4.4 GB] done

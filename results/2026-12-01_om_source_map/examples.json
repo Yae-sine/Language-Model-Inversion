@@ -1,0 +1,92 @@
+{
+ "gpt4_teacher": [
+  "Analyze the following product review and classify it as positive or negative. Explain your reasoning.",
+  "Convert the given Celsius temperature to Fahrenheit and explain, step by step, how you calculated the result.",
+  "Explain the process of creating a homemade pizza from scratch.",
+  "Rewrite the given paragraph in a more casual tone.",
+  "Write a short narrative from the perspective of a dog experiencing its first snowfall.",
+  "Predict possible consequences of rapid advancements in artificial intelligence (AI) within the next 20 years.",
+  "Classify the following objects into two groups based on a common characteristic, and explain the reasoning behind your classification.",
+  "Given the list of historical events, classify each event as a Scientific Achievement, Political Development, or Cultural Milestone."
+ ],
+ "t0": [
+  "Please answer the following question: Build a movie plot around this: Who do the women want to get revenge on? Mr. Hart\nA:",
+  "Formulate an answer to this elaborate question: Which Catholic writer is known for her support of the Austrian-Swedish physicist who worked on radioactivity and nuclear physics?\nA:",
+  "The exercise is to decide whether the question accepts the proposed suggestion as a correct answer. If yes, write \"True\", otherwise write \"False\". Question: when was coca cola invented Suggestion: The Coca-Cola Company also sells concentrate for soda fountains to major restaurants and food service d",
+  "Q:This is a correct answer to the following question about Translation (biology). Yes or no? Answer: The amino acid is joined by its carboxyl group to the 3' OH of the tRNA by an ester bond . Question: where translation on DNA happens\nA:",
+  "Deep lake presents geothermal activity, while Shallow lake has mixing of saline water with fresh water. Deep lake had more instances of divers having problems because of thermoclines.  Which lake has warmer water the bottom?\nA:",
+  "Formulate an answer to this elaborate question: Who was born first, Renen Schorr or Michael Schultz?",
+  "Given the question: Formulate an answer to this elaborate question: S\u00f4nia Maria Campos Braga appeared int 1988 American comedy-drama film, The Milagro Beanfield War and won a BAFTA award nomination in 1981 for what film?\nThe answer is:",
+  "- death date is 1965      - birth date is 23 april 1889      - death place is havana , cuba    - birth place is miraflores , boyeros , havana , cuba    Given the details above, guess who could this information be about.\nAnswer:"
+ ],
+ "self_instruct = super_nat_instr": [
+  "Decide whether the following statement is true or false: \"all dogs are animals.\" Output:",
+  "Task: Tell me what kind of emotion is expressed by the speaker in the recording.\n\nI am sad that we are not going to have a picnic this year.",
+  "Write a function that takes a sentence as input, returns the length of the longest word in the sentence. (the word is defined by its head word)\n\nThe quick brown fox jumps over the lazy dog.\n\nOutput:",
+  "There are three light bulbs: red, green, blue. they can be switched on independently or simultaneously. describe how to turn them on so that each bulb will glow with its own color.\n\nOutput:",
+  "Classify the author's political leaning. output left, right or center.\n\nThe government should provide free healthcare to all citizens.",
+  "Task: There is a string containing 10 words. how many different ways can we choose 3 consecutive words from this string?\nInput: \"apple, banana, orange\"\nOutput:",
+  "Write a paragraph telling me how you spend your weekends.",
+  "Do some research and write a report on something that is related to programming, but not exactly programming itself. for example, how to choose a computer for yourself or how to select a job after graduation."
+ ],
+ "evol_code": [
+  "Create a function that takes in a string and returns a new string with every vowel in reverse order. The function should have a time complexity of O(n), where n is the length of the input string.\n\nExample:\nreverse_vowels(\"Hello\") => \"Holle\"",
+  "Write a code to return the key of the minimum element in a dictionary.\ndict: {'a': 1, 'b': 20, 'c': 3}",
+  "Create a JavaScript function that takes two strings as parameters and checks if the first one contains the second one. The function should be case-sensitive and should return true only if the second string is found as a whole word within the first string.",
+  "Design and implement an algorithm to add two integers with the additional requirement that the solution must not use the '+' operator. The integers can be positive or negative. The solution should also have a time complexity of O(1). num1 = 4, num2 = 5.",
+  "Write a code to find the maximum in a given list of integers. However, you are not allowed to use any built-in functions or methods to solve this problem.\n\nmylist = [1,2,3,4,5]",
+  "Use expand tabs to replace all the tabs in the following text with four spaces.\ntext = '\\thello \\tworld \\t'",
+  "Write a MySQL query to display the most populous region with its population count. The query should only include regions that have a population count greater than 1 million.",
+  "Design a function in Java to output the same string in reverse order, while also converting all uppercase letters to lowercase and vice versa, and removing any digits from the string. String: 'Hello World! 123'"
+ ],
+ "arxiv_math": [
+  "What are the symmetries of the microwave background?",
+  "How to solve korteweg-de vrie?",
+  "What planets can the secondary disks orbit?",
+  "How does gilbert damping work?",
+  "What is the lake effect cloud on titan?",
+  "What is the highest luminosity in the universe?",
+  "What is the role of a jet environment?",
+  "How to use machine learning in astrophysics?"
+ ],
+ "alpaca": [
+  "Convert 1 kilometer to meters.\n1 kilometer",
+  "What is the French word for \"book\"?",
+  "Append the sentence \"It was an enlightening evening\" to the end of the following paragraph.\nThe sun had set, and the little village was becoming less and less alive with each passing hour.",
+  "Generate a classifier which can classify between two classes\nData set of images captured in two different scenes",
+  "Automate an email response confirming a user's registration\nJohn Smith, john@example.com",
+  "Create a new product design for a child's toy.\nProduct: Robot dinosaur",
+  "Rewrite the phrase to give it a more formal tone.\nThe cat jumped onto the table",
+  "Generate a folktale about a fox and a crow."
+ ],
+ "evol": [
+  "In mathematical notation, how would you write the formula for calculating the standard deviation of a population? Categorize the formula under the appropriate data format from the following options: ['HTML page', 'Latext', 'Mark down', 'Shell cmd', 'formula', 'C++ code','Java code','python code','C#",
+  "Incorporate a detailed description of the setting, characters, and their emotions that complement the comic's theme. Moreover, craft a compelling title that encapsulates the humor or message conveyed. Lastly, ensure the caption is an engaging introduction that provides context and insight into the u",
+  "Please write a [Java code] program to calculate the average of the following numbers: 45, 67, 89, 23, 56, 78, 12, 35, 69, 98, 43. Make sure to use a loop to iterate through the array of numbers and calculate the average.",
+  "Construct a sentence with the words \"seize\", \"opportunity\", and \"enjoyment\".",
+  "Rewrite this sentence in the future perfect tense: She has seen the movie",
+  "Imagine a scene in a story using the given elements.\nCold, Night, Stars",
+  "Provide a comprehensive list of evidence-based recommendations that promote the consumption of nutritious foods to enhance an individual's overall health and well-being, emphasizing on the inclusion of a variety of colorful fruits and vegetables, lean proteins, healthy fats, and complex carbohydrate",
+  "Convert the temperature 40 degrees Celsius to Fahrenheit."
+ ],
+ "lamini": [
+  "Where is the Scottish Lowlands located in Scotland?",
+  "Give me some suggestions for vegetarian restaurants in San Francisco.",
+  "The man craved a cigarette. Which may be caused by \"His family urged him to quit smoking.\" or \"He was addicted to nicotine.\"?",
+  "This is some data: Aleksandra Kova\u010d, associatedBand/associatedMusicalArtist, Bebi Dol; Aleksandra Kova\u010d, associatedBand/associatedMusicalArtist, Kornelije Kova\u010d; Aleksandra Kova\u010d, genre, Soul music.\n\nGenerate a detailed description of this data",
+  "Who is likely to receive its coloration and hairy body from its parents?\n\nChoose an answer from this list:\n- Peter the Parakeet\n- Valentina the Vole\n- Terry the Tuna\n- Greta the Grouper",
+  "Hello followers  thank you for following me x\n\nHow would the sentiment of this tweet be described?\nOPTIONS:\n- negative\n- positive",
+  "Chapter 9: verse 23 \u2013 Then I proclaimed a fast there, at the river Ahava, that we might afflict ourselves before our God, to request of him a right way for us, and for our little ones, and for all our substance.\n\nChange the above sentence to sentence case.",
+  "Provide a short summary of the following: A small plane crashed in a remote area, killing all passengers on board."
+ ],
+ "dolly": [
+  "Which one of these are unlike the others: Toyota Supra, Mitsubishi 3000GT, Mazda RX-7, Nissan 300ZX?",
+  "Which episode of season two of Game of Thrones did Alik Sakharov direct?",
+  "If I'm strong in the gym will I be good at rock climbing?",
+  "Name the largest cities in Canada",
+  "What are really considered the Seven Wonders of the World?",
+  "Why was the show Curb Your Enthusiasm so popular?",
+  "Name all of the hosts from all versions of \"The Price is Right.\"",
+  "What are some benefits of running?"
+ ]
+}

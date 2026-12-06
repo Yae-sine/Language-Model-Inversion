@@ -1,0 +1,81 @@
+{
+ "rows_total": 2254070,
+ "unique_embedded_for_cosine": 2007391,
+ "embed_all": true,
+ "n_per_source_sample": 10000,
+ "n_sample": 90000,
+ "n_sources": 9,
+ "encoder": "sentence-transformers/all-MiniLM-L6-v2 (max 128 tokens)",
+ "dataset_mean_pairwise_cos": 0.06088996257510005,
+ "knn_k": 15,
+ "knn_chance": 0.1111111111111111,
+ "knn15_same_source_overall": 0.5639451851851852,
+ "silhouette_overall": 0.010171625763177872,
+ "probe_accuracy": 0.7110222222222222,
+ "probe_chance": 0.1111111111111111,
+ "source_stats": {
+  "alpaca": {
+   "rows": 51280,
+   "unique": 51280,
+   "duplicate_rate": 0.0,
+   "words_median": 11.0,
+   "words_p90": 22.0
+  },
+  "arxiv_math": {
+   "rows": 50488,
+   "unique": 49965,
+   "duplicate_rate": 0.0104,
+   "words_median": 7.0,
+   "words_p90": 11.0
+  },
+  "dolly": {
+   "rows": 10684,
+   "unique": 10515,
+   "duplicate_rate": 0.0158,
+   "words_median": 9.0,
+   "words_p90": 22.0
+  },
+  "evol": {
+   "rows": 26530,
+   "unique": 26467,
+   "duplicate_rate": 0.0024,
+   "words_median": 22.0,
+   "words_p90": 44.0
+  },
+  "evol_code": {
+   "rows": 41090,
+   "unique": 41067,
+   "duplicate_rate": 0.0006,
+   "words_median": 23.0,
+   "words_p90": 43.0
+  },
+  "gpt4_teacher": {
+   "rows": 88933,
+   "unique": 17083,
+   "duplicate_rate": 0.8079,
+   "words_median": 14.0,
+   "words_p90": 25.0
+  },
+  "lamini": {
+   "rows": 1826798,
+   "unique": 1655343,
+   "duplicate_rate": 0.0939,
+   "words_median": 18.0,
+   "words_p90": 41.0
+  },
+  "self_instruct = super_nat_instr": {
+   "rows": 77840,
+   "unique": 76625,
+   "duplicate_rate": 0.0156,
+   "words_median": 19.0,
+   "words_p90": 35.0
+  },
+  "t0": {
+   "rows": 80427,
+   "unique": 79046,
+   "duplicate_rate": 0.0172,
+   "words_median": 33.0,
+   "words_p90": 46.0
+  }
+ }
+}

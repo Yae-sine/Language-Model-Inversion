@@ -1,0 +1,10 @@
+source,rows,unique,duplicate_rate,words_median,embedded_for_cosine,intra_cos,mean_inter_cos,closest_other_source,knn15_same_source,silhouette,probe_recall
+gpt4_teacher,88933,17083,0.8079,14.0,17083,0.1568,0.0738,alpaca,0.6988,0.0502,0.7764
+t0,80427,79046,0.0172,33.0,79046,0.15,0.0557,gpt4_teacher,0.8131,0.0588,0.9272
+self_instruct = super_nat_instr,77840,76625,0.0156,19.0,76625,0.118,0.068,gpt4_teacher,0.5393,-0.0104,0.7328
+evol_code,41090,41067,0.0006,23.0,41067,0.1165,0.0364,self_instruct = super_nat_instr,0.748,0.04,0.88
+arxiv_math,50488,49965,0.0104,7.0,49965,0.1136,0.027,dolly,0.8374,0.0674,0.938
+alpaca,51280,51280,0.0,11.0,51280,0.0936,0.0672,gpt4_teacher,0.2944,-0.0291,0.4368
+evol,26530,26467,0.0024,22.0,26467,0.0755,0.0599,gpt4_teacher,0.2202,-0.0368,0.4292
+lamini,1826798,1655343,0.0939,18.0,1655343,0.0625,0.055,gpt4_teacher,0.3994,-0.0436,0.5132
+dolly,10684,10515,0.0158,9.0,10515,0.061,0.0401,alpaca,0.525,-0.0049,0.7656
